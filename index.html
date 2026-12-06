@@ -336,6 +336,25 @@
     color: var(--accent); border-color: var(--accent);
   }
 
+  /* ---- AI disclosure ---- */
+  .aibox {
+    border: 1px solid #7a3b34;
+    background: #241416;
+    color: #d9a79f;
+    border-radius: 4px;
+    padding: .42rem .7rem;
+    margin: 0 0 1.2rem;
+    display: inline-block;
+    font-size: .72rem;
+    font-variant: small-caps;
+    letter-spacing: .13em;
+  }
+  [data-theme="light"] .aibox {
+    border-color: #b08a84;
+    background: #f7eceb;
+    color: #7a3b34;
+  }
+
   /* ---- trilogy masthead ---- */
   .kicker {
     font-family: var(--serif); font-variant: small-caps;
@@ -434,6 +453,8 @@
 <body>
 <div class="page">
 <main>
+
+<p class="aibox">This article is AI generated</p>
 
 <div class="themebar" role="group" aria-label="Colour theme">
   <span class="lbl">theme</span>
