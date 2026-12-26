@@ -367,21 +367,7 @@
     font-variant: small-caps; letter-spacing: .12em;
     font-size: .95rem; color: var(--ink-dim); margin-top: .35rem;
   }
-  .trilogy {
-    display: flex; flex-wrap: wrap; gap: 0 1.5rem;
-    border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-    padding: .6rem 0; margin: 0 0 1rem;
-    font-size: .78rem; line-height: 1.5;
-  }
-  .trilogy div { flex: 1 1 10rem; min-width: 9rem; }
-  .trilogy .n {
-    font-family: var(--mono); font-size: .68rem;
-    color: var(--ink-faint); letter-spacing: .08em; display: block;
-  }
-  .trilogy .t { color: var(--blue); }
-  .trilogy .here .t { color: var(--accent); }
-  .trilogy .here .n { color: var(--accent); }
-  .trilogy .d { color: var(--ink-faint); font-style: italic; }
+  .trilogy{margin:18px 0 16px;padding:12px 18px 12px 16px;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 6%,transparent);border-radius:0 6px 6px 0;width:fit-content;max-width:100%;text-align:left}.trilogy .q-head{font-family:var(--sans,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif);font-size:10.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}.trilogy ol{list-style:none;margin:0;padding:0}.trilogy li{display:flex;align-items:baseline;gap:12px;font-family:var(--display);font-size:17px;line-height:1.5;margin:0;padding:0}.trilogy li::before{content:none}.trilogy .q-n{width:2.1em;flex:none;text-align:right;font-size:14px;font-weight:500;letter-spacing:.08em;color:var(--muted,var(--ink-faint))}.trilogy .q-t{font-style:italic;color:var(--fg,var(--ink));text-decoration:none;border:0}.trilogy a.q-t{border-bottom:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}.trilogy a.q-t:hover{color:var(--accent);border-bottom-color:var(--accent)}.trilogy .q-r{font-family:var(--sans,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif);font-size:12px;font-style:normal;color:var(--muted,var(--ink-faint))}.trilogy .cur .q-t{font-weight:600}.trilogy .cur .q-n{color:var(--accent)}.trilogy .q-here{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--bg);background:var(--accent);padding:1px 7px;border-radius:3px;position:relative;top:-2px}@media (max-width:600px){.trilogy li{flex-wrap:wrap;gap:2px 10px}.trilogy .q-r{display:none}}
 
   /* ---- numbered run steps ---- */
   .step { display: flex; gap: .9rem; margin: 1.5rem 0; align-items: baseline; }
@@ -469,23 +455,7 @@
 clearing and finality — then rebuilt as software, on Chronicle's microsecond queues and a real-time q/kdb+
 tickerplant</p>
 
-<div class="trilogy">
-  <div class="here">
-    <span class="n">PART ONE</span>
-    <span class="t">The Order &amp; Trade Lifecycle</span><br>
-    <span class="d">the map — what the machine is</span>
-  </div>
-  <div>
-    <span class="n">PART TWO</span>
-    <a class="t" href="https://rohanshiloh.github.io/exec-tca-stack/">Anatomy of a Fill</a><br>
-    <span class="d">the territory — how we measure it</span>
-  </div>
-  <div>
-    <span class="n">PART THREE</span>
-    <a class="t" href="https://rohanshiloh.github.io/tickerplant.ai/">Sharded Ticks</a><br>
-    <span class="d">the machine — building it to scale</span>
-  </div>
-</div>
+<nav class="trilogy" aria-label="The Trilogy"><div class="q-head">The Trilogy</div><ol><li class="cur"><span class="q-n">I</span><span class="q-t">The Order &amp; Trade Lifecycle</span><span class="q-r">The Map</span><span class="q-here">this page</span></li><li><span class="q-n">II</span><a class="q-t" href="https://rohanshiloh.github.io/exec-tca-stack/">Anatomy of a Fill</a><span class="q-r">The Territory</span></li><li><span class="q-n">III</span><a class="q-t" href="https://rohanshiloh.github.io/tickerplant.ai/">Sharded Ticks, Segmented History</a><span class="q-r">The Machine</span></li></ol></nav>
 
 <p class="byline"><a href="https://rohanshiloh.github.io/order-trade-lifecycle/"><span class="dom">rohanshiloh.github.io/</span>order-trade-lifecycle</a></p>
 
